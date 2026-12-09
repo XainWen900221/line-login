@@ -27,7 +27,7 @@
 "use strict";
 // 部署設定：兩個值都要和 Jetson .env 的 LIFF_ID、LINE_BIND_PUBLIC_URL 一致
 const LIFF_ID = "2012261135-hrMxtLXw";                    // LINE Developers → LINE Login 頻道 → LIFF
-const JETSON = "http://192.168.50.21:5004";  // 只接受內網 IP（不從 QR code 讀，避免被改成別的地方）
+const JETSON = "http://192.168.50.222:5004";  // 只接受內網 IP（不從 QR code 讀，避免被改成別的地方）
 
 const msg = document.getElementById("msg"), send = document.getElementById("send");
 function privateOrigin(u) {
